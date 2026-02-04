@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Site Complexe</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .hero {
+            background: url('https://via.placeholder.com/1200x400') no-repeat center;
+            background-size: cover;
+            height: 400px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            background: #f2f2f2;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mon Site Professionnel</h1>
+</header>
+
+<nav>
+    <a href="#">Accueil</a>
+    <a href="#">Services</a>
+    <a href="#">Portfolio</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+    Bienvenue sur mon site
+</div>
+
+<div class="container">
+    <h2>Nos Services</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Développement Web</h3>
+            <p>Création de sites modernes.</p>
+        </div>
+
+        <div class="card">
+            <h3>Applications</h3>
+            <p>Création d'applications Python et mobiles.</p>
+        </div>
+
+        <div class="card">
+            <h3>IA</h3>
+            <p>Projets d'intelligence artificielle.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2026 Mon Site - Tous droits réservés
+</footer>
+
+</body>
+</html>
